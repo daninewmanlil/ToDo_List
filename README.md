@@ -11,4 +11,4 @@ Mi primer proyecto para practicar JavaScript.
 
 ## Estado
 
-🟡 En desarrollo
+🟡Terminado
